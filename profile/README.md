@@ -1,3 +1,3 @@
-## Innovative infrastructures for powering tomorrow's businesses, today.
+## Engineering the infrastructure of tomorrow.
 
-Empowering modern businesses with infrastructures & platforms to save time, enhance productivity, and fuel growth.
+We design, develop, and deliver sophisticated software and digital infrastructure that help businesses innovate, scale, and move forward.
