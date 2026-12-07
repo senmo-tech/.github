@@ -1,3 +1,19 @@
-## Engineering the infrastructure of tomorrow.
+# Engineering the infrastructure of tomorrow.
 
-We design, develop, and deliver sophisticated software and digital infrastructure that help businesses innovate, scale, and move forward.
+Senmo Technologies is a technology company focused on software engineering, digital infrastructure, and technology innovation.
+
+We build scalable platforms, connected systems, and developer-first solutions that power modern digital businesses.
+
+### Our products
+
+- **InfraRails** — Programmable financial infrastructure.
+- **Hyperhash** — Blockchain and digital asset infrastructure.
+- **Foundry** — Product engineering and systems integration.
+
+### Our expertise
+
+Software Engineering · Cloud Infrastructure · API Development · Systems Integration · Platform Engineering
+
+---
+
+**Discover more:** [senmo.io](https://senmo.io)
