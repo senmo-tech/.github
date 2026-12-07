@@ -6,7 +6,7 @@ We build scalable platforms, connected systems, and developer-first solutions th
 
 ### Our products
 
-- **InfraRails** — Programmable financial infrastructure.
+- **Infrarails** — Programmable financial infrastructure.
 - **Hyperhash** — Blockchain and digital asset infrastructure.
 - **Foundry** — Product engineering and systems integration.
 
